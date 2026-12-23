@@ -9,6 +9,7 @@ Small JavaScript exercises for practicing common programming and pattern problem
 ## Number problems
 
 - [count_digits.js](./count_digits.js) — counts the digits in an integer.
+- [is_palindrome.js](./is_palindrome.js) — checks whether an integer reads the same forward and backward.
 
 ## Star patterns
 
@@ -29,5 +30,6 @@ Run a solution with Node.js from the repository root:
 
 ```sh
 node count_digits.js
+node is_palindrome.js
 node star-pattern/increasing_number_triangle.js
 ```
